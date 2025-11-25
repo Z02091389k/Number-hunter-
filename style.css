@@ -1,0 +1,39 @@
+body {
+    font-family: "Vazirmatn", sans-serif;
+    text-align: center;
+    background: #f0f8ff;
+    direction: rtl;
+}
+
+#game-box {
+    width: 60%;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #b3b3b3;
+}
+
+button {
+    padding: 15px;
+    margin: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#feedback {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+#score, #timer {
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#next-btn {
+    background: #4caf50;
+    color: white;
+}
